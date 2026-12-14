@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-07-13 12:08+0000\n"
+"POT-Creation-Date: 2026-12-14 01:49-0500\n"
 "PO-Revision-Date: 2019-02-26 13:00+0000\n"
 "Last-Translator: Bastian Mertgen <b.mertgen@bastian-mertgen.de>\n"
 "Language-Team: German <http://*/projects/freepbx/customappsreg/de/>\n"
@@ -55,6 +55,12 @@ msgid ""
 msgstr ""
 "Eine kurze Beschreibung dieser Nebenstelle, die im Nebenstellenverzeichnis "
 "veröffentlicht wird"
+
+#: views/customdests/form.php:136
+msgid ""
+"Brief description that will be published to modules when showing "
+"destinations. Example: My Weather App"
+msgstr ""
 
 #: views/customdests/form.php:109
 msgid ""
@@ -248,7 +254,7 @@ msgstr "Absenden"
 msgid "Target"
 msgstr "Ziel"
 
-#: views/customextens/form.php:122
+#: views/customextens/form.php:130
 msgid "The entered extension conflicts with another extension on the system"
 msgstr ""
 "Die eingegebene Nebenstelle verursacht einen Konflikt mit einer anderen "

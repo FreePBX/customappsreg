@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-07-13 12:08+0000\n"
+"POT-Creation-Date: 2026-12-14 01:49-0500\n"
 "PO-Revision-Date: 2017-03-17 00:21+0200\n"
 "Last-Translator: Nicolas <freepbx@riendeau.org>\n"
 "Language-Team: French <http://weblate.freepbx.org/projects/freepbx/"
@@ -66,6 +66,12 @@ msgid ""
 msgstr ""
 "Brève description qui sera publiée dans le registre de poste sur de ce poste "
 "téléphonique"
+
+#: views/customdests/form.php:136
+msgid ""
+"Brief description that will be published to modules when showing "
+"destinations. Example: My Weather App"
+msgstr ""
 
 #: views/customdests/form.php:109
 msgid ""
@@ -269,7 +275,7 @@ msgstr "Soumettre"
 msgid "Target"
 msgstr "Destination"
 
-#: views/customextens/form.php:122
+#: views/customextens/form.php:130
 msgid "The entered extension conflicts with another extension on the system"
 msgstr ""
 "Le numéro de poste fourni est en conflit avec un autre poste sur le système"

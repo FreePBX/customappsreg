@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-07-13 12:08+0000\n"
+"POT-Creation-Date: 2026-12-14 01:49-0500\n"
 "PO-Revision-Date: 2016-06-07 03:01+0200\n"
 "Last-Translator: Ernesto <ecasas@sangoma.com>\n"
 "Language-Team: Spanish <http://weblate.freepbx.org/projects/freepbx/"
@@ -49,6 +49,12 @@ msgid ""
 msgstr ""
 "Breve descripción que será publicada en el registro de extensiones acerca de "
 "esta extensión"
+
+#: views/customdests/form.php:136
+msgid ""
+"Brief description that will be published to modules when showing "
+"destinations. Example: My Weather App"
+msgstr ""
 
 #: views/customdests/form.php:109
 msgid ""
@@ -249,7 +255,7 @@ msgstr "Enviar"
 msgid "Target"
 msgstr "Objetivo"
 
-#: views/customextens/form.php:122
+#: views/customextens/form.php:130
 msgid "The entered extension conflicts with another extension on the system"
 msgstr ""
 "Las extensión introducida hace conflicto con otra extensión en el sistema"
